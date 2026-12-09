@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>주문 목록 10</title>
+<style>
+ body { font-family: sans-serif; margin: 2em; }
+ table { border-collapse: collapse; }
+ th, td { border: 1px solid #999; padding: 4px 8px; }
+ th { background: #eee; }
+ .pagination a, .pagination span { margin-right: 8px; }
+</style>
+</head>
+<body>
+<h1>IME Logistics Portal</h1>
+<h2>주문 목록 (10 페이지)</h2>
+<table class="orders">
+<thead><tr><th>주문번호</th><th>주문일</th><th>창고</th><th>지역</th><th>카테고리</th><th>배송비</th><th>약속 배송일</th><th>실제 배송일</th><th>상태</th></tr></thead>
+<tbody>
+<tr><td>ORD-0181</td><td>2026-11-28</td><td>포항센터</td><td>광주</td><td>전자제품</td><td>5,000원</td><td>2026-12-01</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0182</td><td>2026-11-28</td><td>대구센터</td><td>광주</td><td>식품</td><td>3,000원</td><td>2026-12-01</td><td>-</td><td>취소</td></tr>
+<tr><td>ORD-0183</td><td>2026-11-28</td><td>포항센터</td><td>광주</td><td>전자제품</td><td>5,000원</td><td>2026-12-01</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0184</td><td>2026-11-28</td><td>포항센터</td><td>대전</td><td>전자제품</td><td>6,000원</td><td>2026-11-30</td><td>2026-11-30</td><td>배송완료</td></tr>
+<tr><td>ORD-0185</td><td>2026-11-28</td><td>울산센터</td><td>부산</td><td>생활용품</td><td>4,000원</td><td>2026-11-30</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0186</td><td>2026-11-28</td><td>대구센터</td><td>광주</td><td>식품</td><td>4,000원</td><td>2026-12-01</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0187</td><td>2026-11-28</td><td>대구센터</td><td>강원</td><td>생활용품</td><td>4,500원</td><td>2026-12-01</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0188</td><td>2026-11-28</td><td>포항센터</td><td>강원</td><td>의류</td><td>3,500원</td><td>2026-12-01</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0189</td><td>2026-11-28</td><td>포항센터</td><td>강원</td><td>전자제품</td><td>5,500원</td><td>2026-12-01</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0190</td><td>2026-11-29</td><td>포항센터</td><td>서울</td><td>의류</td><td>4,000원</td><td>2026-12-02</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0191</td><td>2026-11-29</td><td>포항센터</td><td>부산</td><td>생활용품</td><td>4,500원</td><td>2026-12-01</td><td>2026-11-30</td><td>배송완료</td></tr>
+<tr><td>ORD-0192</td><td>2026-11-29</td><td>대구센터</td><td>대전</td><td>전자제품</td><td>5,500원</td><td>2026-12-01</td><td>2026-11-30</td><td>배송완료</td></tr>
+<tr><td>ORD-0193</td><td>2026-11-29</td><td>울산센터</td><td>광주</td><td>식품</td><td>3,000원</td><td>2026-12-02</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0194</td><td>2026-11-29</td><td>포항센터</td><td>광주</td><td>의류</td><td>3,000원</td><td>2026-12-02</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0195</td><td>2026-11-30</td><td>대구센터</td><td>광주</td><td>식품</td><td>3,500원</td><td>2026-12-03</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0196</td><td>2026-11-30</td><td>울산센터</td><td>강원</td><td>의류</td><td>3,500원</td><td>2026-12-03</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0197</td><td>2026-11-30</td><td>대구센터</td><td>강원</td><td>생활용품</td><td>4,500원</td><td>2026-12-03</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0198</td><td>2026-11-30</td><td>대구센터</td><td>부산</td><td>식품</td><td>3,500원</td><td>2026-12-02</td><td>-</td><td>배송중</td></tr>
+<tr><td>ORD-0199</td><td>2026-11-30</td><td>포항센터</td><td>부산</td><td>식품</td><td>4,000원</td><td>2026-12-02</td><td>-</td><td>취소</td></tr>
+<tr><td>ORD-0200</td><td>2026-11-30</td><td>울산센터</td><td>광주</td><td>생활용품</td><td>3,500원</td><td>2026-12-03</td><td>-</td><td>배송중</td></tr>
+</tbody>
+</table>
+<div class="pagination"><a href="page-9.html">이전</a> <span>10 / 10</span></div>
+<p><a href="../index.html">메인으로</a></p>
+<footer><p>기준일: 2026-12-01 · 본 사이트의 데이터는 실습용 가상 데이터입니다.</p></footer>
+</body>
+</html>
